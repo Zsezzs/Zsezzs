@@ -1,1 +1,1 @@
-![Púderrózsaszín liliom apró fénycsillagokkal](./liliom.png)
+![liliom](./liliom.png)
